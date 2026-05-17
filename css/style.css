@@ -1,0 +1,320 @@
+/* ================================================
+   SWEET CRUMBS BAKERY - External Stylesheet
+   File: style.css
+   ================================================ */
+
+/* === RESET & BASE === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Georgia", serif;
+  background-color: #fdf6ec;
+  color: #3b2a1a;
+}
+
+/* === NAVIGATION === */
+nav {
+  background-color: #7b3f00;
+  padding: 16px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav .logo {
+  color: #fdf6ec;
+  font-size: 1.6rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* ================================================
+   SOAL 7 — CSS
+   Lengkapi style untuk "nav ul" agar list navigation
+   tampil secara HORIZONTAL (sejajar ke samping),
+   tanpa bullet point, dan dengan jarak antar item 24px.
+
+   Petunjuk property yang digunakan:
+   - list-style: ...
+   - display: ...
+   - gap: ...
+   ================================================ */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+nav ul li a {
+  color: #fdf6ec;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+
+nav ul li a:hover {
+  color: #f5c97a;
+}
+
+/* === HERO SECTION === */
+.hero {
+  background-color: #f5c97a;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #7b3f00;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #5a3010;
+  margin-bottom: 32px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.btn {
+  background-color: #7b3f00;
+  color: #fdf6ec;
+  padding: 14px 32px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  display: inline-block;
+  transition: background-color 0.2s;
+}
+
+.btn:hover {
+  background-color: #5a3010;
+}
+
+/* === PRODUCTS SECTION === */
+.products {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.products h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #7b3f00;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.product-card {
+  background-color: #fff8f0;
+  border: 1px solid #e8d5b7;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: left;
+}
+
+.product-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  background-color: #e8d5b7;
+}
+
+.product-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  color: #7b3f00;
+}
+
+.product-card p {
+  font-size: 0.9rem;
+  color: #6b4c2a;
+  margin-bottom: 12px;
+}
+
+/* ================================================
+   SOAL 8 — CSS
+   Lengkapi style untuk ".product-card .price"
+   agar harga tampil dengan:
+   - Warna teks: #c0392b (merah tua)
+   - Ukuran font: 1.1rem
+   - Teks tebal (bold)
+   ================================================ */
+.product-card .price {
+  color: #c0392b;
+  font-size: 1.1rem;
+  font: bold;
+}
+
+/* === WHY US SECTION === */
+.why-us {
+  background-color: #7b3f00;
+  color: #fdf6ec;
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.why-us h2 {
+  font-size: 2rem;
+  margin-bottom: 32px;
+}
+
+.why-us ul {
+  list-style: none;
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.why-us ul li {
+  padding: 12px 0;
+  border-bottom: 1px solid #a0622a;
+  font-size: 1rem;
+}
+
+.why-us ul li::before {
+  content: "✦ ";
+  color: #f5c97a;
+}
+
+/* === ABOUT PAGE STYLES === */
+.about-hero {
+  background-color: #f5c97a;
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.about-hero h1 {
+  font-size: 2.4rem;
+  color: #7b3f00;
+  margin-bottom: 16px;
+}
+
+.about-content {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 0 40px;
+  line-height: 1.8;
+}
+
+.about-content h2 {
+  font-size: 1.6rem;
+  color: #7b3f00;
+  margin-bottom: 16px;
+  margin-top: 40px;
+}
+
+.about-content p {
+  margin-bottom: 16px;
+  color: #5a3010;
+}
+
+/* ================================================
+   SOAL 9 — CSS
+   Lengkapi style untuk ".team-list"
+   agar daftar nama tim tampil dalam 2 kolom
+   dengan jarak antar baris 12px.
+
+   Petunjuk property yang digunakan:
+   - display: grid
+   - grid-template-columns: ...
+      (gunakan repeat(2, 1fr) untuk 2 kolom dengan lebar sama)
+   - row-gap: ...
+   ================================================ */
+.team-list {
+  list-style: disc;
+  padding-left: 20px;
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  row-gap: 12px;
+}
+
+.team-list li {
+  color: #5a3010;
+  font-size: 1rem;
+}
+
+/* === CONTACT PAGE STYLES === */
+.contact-hero {
+  background-color: #f5c97a;
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.contact-hero h1 {
+  font-size: 2.4rem;
+  color: #7b3f00;
+}
+
+.contact-content {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 0 40px;
+}
+
+.contact-content h2 {
+  font-size: 1.4rem;
+  color: #7b3f00;
+  margin-bottom: 12px;
+  margin-top: 32px;
+}
+
+.contact-info p {
+  font-size: 1rem;
+  color: #5a3010;
+  margin-bottom: 8px;
+  line-height: 1.7;
+}
+
+.hours-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.hours-table th,
+.hours-table td {
+  border: 1px solid #e8d5b7;
+  padding: 10px 16px;
+  text-align: left;
+  color: #5a3010;
+}
+
+.hours-table th {
+  background-color: #f5c97a;
+  color: #7b3f00;
+}
+
+/* ================================================
+   SOAL 10 — CSS
+   Lengkapi style untuk ".hours-table tr:nth-child(even)"
+    agar baris genap pada tabel punya warna latar : #fff8f0
+   (efek zebra stripe / selang-seling)
+   ================================================ */
+.hours-table tr:nth-child(even) {
+  background-color: #fff8f0;
+}
+
+/* === FOOTER === */
+footer {
+  background-color: #3b2a1a;
+  color: #c9a87c;
+  text-align: center;
+  padding: 24px 40px;
+  font-size: 0.9rem;
+}

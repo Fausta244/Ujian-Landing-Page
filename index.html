@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!--
+  ================================================
+  SOAL 1
+  Lengkapi tag <title> di bawah ini.
+  Isi dengan judul halaman: "Sweet Crumbs Bakery"
+  ================================================ -->
+  <title>Sweet Crumbs Bakery</title>
+
+  <!--
+  ================================================
+  SOAL 2
+  Hubungkan file CSS eksternal "style.css"
+  menggunakan tag <link> yang benar.
+  Gunakan atribut rel="stylesheet" dan href yang tepat.
+  ================================================ -->
+  <link rel="stylesheet" href="css/style.css" />
+
+</head>
+
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav>
+    <div class="logo">🥐 Sweet Crumbs</div>
+
+    <!--
+    ================================================
+    SOAL 3
+    Lengkapi navigasi di bawah ini.
+    Buat sebuah unordereed list yang berisi 3 item.
+    Setiap item berisi elemen a yang mengarah ke:
+      1. "index.html"  → teks: Home
+      2. "about.html"  → teks: About
+      3. "contact.html" → teks: Contact
+    ================================================ -->
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero">
+    <h1>Roti Hangat, Setiap Hari</h1>
+    <p>Dibuat dengan cinta dan bahan-bahan pilihan terbaik langsung dari dapur kami.</p>
+    <a href="contact.html" class="btn">Hubungi Kami</a>
+  </section>
+
+  <!-- ===== PRODUCTS SECTION ===== -->
+  <section class="products">
+    <h2>Menu Unggulan Kami</h2>
+
+    <div class="product-grid">
+
+      <!-- PRODUCT CARD 1 -->
+      <div class="product-card">
+        <!--
+        ================================================
+        SOAL 4
+        Isi atribut src dengan URL gambar yang sudah disediakan.
+        ================================================ -->
+        <img src="assets/img/croissant_butter.png" alt="Croissant Butter" />
+        <h3>Croissant Butter</h3>
+        <p>Renyah di luar, lembut di dalam. Klasik Prancis yang tak pernah membosankan.</p>
+
+        <!--
+        ================================================
+        SOAL 4A
+        Tambahkan harga produk ini menggunakan paragraf
+        dengan class="price".
+        Isi teksnya dengan: "Rp 18.000"
+        ================================================ -->
+        <p class="price">Rp 18.000</p>
+
+      </div>
+
+      <!-- PRODUCT CARD 2 -->
+      <div class="product-card">
+        <img src="assets/choco_lava_cake.png" alt="Choco Lava Cake" />
+        <h3>Choco Lava Cake</h3>
+        <p>Cokelat leleh di dalamnya — sensasi hangat yang bikin nagih setiap gigitan.</p>
+        <p class="price">Rp 25.000</p>
+      </div>
+
+      <!-- PRODUCT CARD 3 -->
+      <div class="product-card">
+        <img src="assets/img/cinnamon_roll.png" alt="Cinnamon Roll" />
+        <h3>Cinnamon Roll</h3>
+        <p>Gulungan kayu manis yang dibalut krim keju lembut, harum dan menggiurkan.</p>
+        <p class="price">Rp 22.000</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== WHY US SECTION ===== -->
+  <section class="why-us">
+    <h2>Kenapa Pilih Kami?</h2>
+
+    <!--
+    ================================================
+    SOAL 5
+    Buat sebuah unordered list berisi 4 keunggulan toko ini.
+    Isi dengan keunggulan seperti:
+      - Bahan alami tanpa pengawet
+      - Dipanggang segar setiap pagi pukul 05.00
+      - Tersedia pilihan gluten-free
+      - Pengiriman ke seluruh kota
+    (Boleh menambah atau mengganti kalimat sendiri)
+    ================================================ -->
+    <ul>
+      <li>Bahan alami tanpa pengawet</li>
+      <li>Dipanggang segar setiap pagi pukul 05.00</li>
+      <li>Tersedia pilihan gluten-free</li>
+      <li>Pengiriman ke seluruh kota</li>
+    </ul>
+
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>&copy; 2025 Sweet Crumbs Bakery. All rights reserved.</p>
+  </footer>
+
+</body>
+
+</html>
